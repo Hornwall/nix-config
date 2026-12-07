@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1781535004,
-        "narHash": "sha256-YaJ3lcEoVRdKzyiWrwF69cX6EwkAGXIpcBHQM7Nt1g8=",
+        "lastModified": 1796223906,
+        "narHash": "sha256-YZDFkB2d7C8J4Pk2xy4dR9VoY438TkF8B3iWZvZDxxg=",
         "ref": "refs/heads/main",
-        "rev": "861b777bb618dc5ee0e7852dcc51cac7eed32e17",
-        "revCount": 12,
+        "rev": "d0a61cae9e8304c11806e2eb904b2397a01c02a0",
+        "revCount": 14,
         "type": "git",
         "url": "ssh://git@github.com/Teamtailor/aboard-admin-cli.git"
       },
@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1781694925,
-        "narHash": "sha256-eOvWaKdeTrQZoDlFJ3FaaDqYPiTdS5QDMVS/RlD/jW8=",
+        "lastModified": 1796223900,
+        "narHash": "sha256-csBtPF97as6hUtxlarGrQVzYwuJi63KINYeLCPM6dVk=",
         "ref": "refs/heads/main",
-        "rev": "498ea05513a0fb70f9cf67a9b209ba230e595078",
-        "revCount": 33,
+        "rev": "f72003eb4503fe2889fb13f9ca6f00140df2f312",
+        "revCount": 35,
         "type": "git",
         "url": "ssh://git@github.com/Teamtailor/aboard-cli.git"
       },
@@ -123,11 +123,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796139414,
-        "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
+        "lastModified": 1796585350,
+        "narHash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
+        "rev": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
         "type": "github"
       },
       "original": {
@@ -184,11 +184,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796098639,
-        "narHash": "sha256-1y2szwdr6vwZPJjJIPUh8pK+OFvCTaKpjpRpqIEb+dA=",
+        "lastModified": 1796497007,
+        "narHash": "sha256-OLXAYm7X3o5DT6GcQrD/RzZ5EzR1gPrAja/KVTvVoYI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "8c5f4a7eea85fbc561588082cbc4da65305f3cda",
+        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
         "type": "github"
       },
       "original": {
@@ -238,11 +238,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796130676,
-        "narHash": "sha256-mt0zZzSI40NjIUg5QHx6gR/1CPdUyhTFReH7ePsCbL8=",
+        "lastModified": 1796312868,
+        "narHash": "sha256-K/vAvE+6o/V5Cpyr6+PT8r1oEEbxpSaJjVSBGJlUXZg=",
         "ref": "refs/heads/main",
-        "rev": "475352e6932d187d1150f2bb33ee5ed4710232c6",
-        "revCount": 96,
+        "rev": "38dd1456d87863a7f48f1538ba59390b7209d243",
+        "revCount": 101,
         "type": "git",
         "url": "ssh://git@github.com/Hornwall/review-tool.git"
       },
