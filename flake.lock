@@ -238,11 +238,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796312868,
-        "narHash": "sha256-K/vAvE+6o/V5Cpyr6+PT8r1oEEbxpSaJjVSBGJlUXZg=",
+        "lastModified": 1796651453,
+        "narHash": "sha256-RoIyEsRlmMQxNfaAmmn8ja+YZhM5IMhfXsQfQmq2hqc=",
         "ref": "refs/heads/main",
-        "rev": "38dd1456d87863a7f48f1538ba59390b7209d243",
-        "revCount": 101,
+        "rev": "a7d7517edd7bbccd2a2c1fb92a81857e7769c808",
+        "revCount": 104,
         "type": "git",
         "url": "ssh://git@github.com/Hornwall/review-tool.git"
       },
