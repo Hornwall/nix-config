@@ -11,6 +11,7 @@
 , installShellFiles
 , libclang
 , alsa-lib
+, sqlite
 , openssl
 , wtype
 , dotool
@@ -104,6 +105,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   buildInputs = [
     openssl
     alsa-lib
+    sqlite
   ]
   ++ lib.optionals vulkanSupport [
     vulkan-headers
