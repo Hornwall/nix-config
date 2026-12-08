@@ -1,4 +1,4 @@
-{ config, lib, pkgs, ... }:
+{ config, lib, pkgs, inputs, ... }:
 
 let
   # Full system update: flake inputs, pinned Claude packages, NixOS, Home Manager,
@@ -60,6 +60,7 @@ in
 {
   home.packages = [
     nixUpdate
+    inputs.review-tool.packages.${pkgs.stdenv.hostPlatform.system}.default
     # Development Tools
     pkgs.kitty
     pkgs.ghostty
@@ -95,6 +96,7 @@ in
     pkgs.xtool
     pkgs.t3code
     pkgs.unstable.pi-coding-agent
+    pkgs.unstable.unsloth-desktop
 
     # Desktop Applications
     pkgs.spotify

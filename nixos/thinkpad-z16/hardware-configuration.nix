@@ -22,7 +22,6 @@
     ];
   };
   boot.consoleLogLevel = 0;
-  boot.initrd.verbose = false;
   boot.loader.timeout = 0;
   boot.kernelParams = [
     "quiet"
@@ -40,7 +39,6 @@
   boot.initrd.luks.devices = {
     root = {
       device = "/dev/disk/by-uuid/4fc51fd7-34c7-4371-be86-9037fc0dbfe0";
-      preLVM = true;
       allowDiscards = true;
     };
   };

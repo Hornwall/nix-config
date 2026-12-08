@@ -162,6 +162,16 @@
 
   # Enable touchpad support (enabled default in most desktopManager).
   # services.xserver.libinput.enable = true;
+
+  # The SNSL0027 touchpad flags most finger touches as MT_TOOL_PALM, so libinput
+  # drops them and multi-finger gestures register as one finger. Ignore the
+  # device's palm flag; libinput's own edge/typing palm detection still applies.
+  environment.etc."libinput/local-overrides.quirks".text = ''
+    [SNSL0027 Touchpad ignore tool palm]
+    MatchName=SNSL0027:00 2C2F:0027 Touchpad
+    MatchUdevType=touchpad
+    AttrEventCode=-ABS_MT_TOOL_TYPE;
+  '';
   #allow unfree packages
   nixpkgs = {
     config.allowUnfree = true;
