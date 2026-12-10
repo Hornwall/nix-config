@@ -2,11 +2,11 @@
 
 stdenv.mkDerivation rec {
   pname = "tuple";
-  version = "v2026_09_16.1";
+  version = "v2026_12_08.0";
 
   src = fetchurl {
     url = "https://tuple-client-releases.s3.amazonaws.com/linux/${version}/x86_64/tuple";
-    hash = "sha256-pvPaOV6qD0NDEioEjeywrkfxyjb1fEaEd6cRtnPd5PM=";
+    hash = "sha256-E4JbRHHkg31w39/WKbi42NlsrZKPfQX0BUP2cvUu9tU=";
   };
 
   dontUnpack = true;
