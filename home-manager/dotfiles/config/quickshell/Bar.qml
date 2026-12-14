@@ -64,12 +64,6 @@ PanelWindow {
     }
 
     ScriptValue {
-        id: voxtype
-        command: [Quickshell.env("HOME") + "/.config/quickshell/scripts/voxtype-icon.sh"]
-        interval: 2000
-    }
-
-    ScriptValue {
         id: recording
         command: [Quickshell.env("HOME") + "/.config/quickshell/scripts/recording-icon.sh"]
         interval: 2000
@@ -221,10 +215,6 @@ PanelWindow {
                 }
                 textColor: bar.battery.percentage < 0.15 ? "#d1434c" : "#ffffff"
                 onClicked: bar.togglePopup(powerPopup)
-            }
-
-            BarButton {
-                text: voxtype.text || "󰍬"
             }
 
             BarButton {

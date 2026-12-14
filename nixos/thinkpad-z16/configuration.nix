@@ -223,7 +223,6 @@
     docker-compose
     beyond-identity
     tuple
-    voxtype-vulkan
     wtype
     quickemu
     xdg-desktop-portal-gtk

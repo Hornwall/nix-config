@@ -189,7 +189,6 @@
     gnomeExtensions.dash-to-panel
     retroarch
     docker-compose
-    voxtype-vulkan
     wtype
     xdg-desktop-portal-gtk
     xdg-desktop-portal-hyprland
