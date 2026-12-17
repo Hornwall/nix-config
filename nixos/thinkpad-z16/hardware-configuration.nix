@@ -16,9 +16,39 @@
     theme = "rings";
     themePackages = with pkgs; [
       # By default we would install all themes
-      (adi1090x-plymouth-themes.override {
+      ((adi1090x-plymouth-themes.override {
         selected_themes = [ "rings" ];
-      })
+      }).overrideAttrs (old: {
+        # The theme positions everything once at startup, relative to the first
+        # display. With an external monitor plymouth uses a shared coordinate
+        # space the size of the largest display, with smaller displays centred
+        # in it, so everything ends up off-centre. Centre on that shared space
+        # (re-evaluated every frame for the animation) and keep the prompts
+        # inside the smallest display so they are visible on all of them.
+        postFixup = (old.postFixup or "") + ''
+          substituteInPlace $out/share/plymouth/themes/rings/rings.script \
+            --replace-fail "progress = 0;" "progress = 0;
+
+          fun SafeHeight ()
+            {
+              local.safe_h = Window.GetHeight();
+              for (local.safe_n = 0; local.safe_n < 8; local.safe_n++)
+                {
+                  if (Window.GetHeight(local.safe_n) < local.safe_h)
+                    local.safe_h = Window.GetHeight(local.safe_n);
+                }
+              return local.safe_h;
+            }
+          fun SafeTop () { return (Window.GetHeight() - SafeHeight()) / 2; }
+          fun SafeBottom () { return (Window.GetHeight() + SafeHeight()) / 2; }" \
+            --replace-fail "    progress++;" "    progress++;
+              flyingman_sprite.SetX(Window.GetWidth() / 2 - flyingman_image[0].GetWidth() / 2);
+              flyingman_sprite.SetY(Window.GetHeight() / 2 - flyingman_image[0].GetHeight() / 2);" \
+            --replace-fail "screen.half.w - " "Window.GetWidth() / 2 - " \
+            --replace-fail "screen.h - " "SafeBottom() - " \
+            --replace-fail "2, message.image.GetHeight())" "2, SafeTop() + message.image.GetHeight())"
+        '';
+      }))
     ];
   };
   boot.consoleLogLevel = 0;
