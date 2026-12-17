@@ -84,6 +84,7 @@
 
   # Enabled fwupd
   services.fwupd.enable = true;
+  services.usbmuxd.enable = true;
 
   # Enable flatpaks
   services.flatpak.enable = true;
@@ -197,7 +198,7 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.hannes = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "docker" "tss" ]; # tss: TPM access for Beyond Identity
+    extraGroups = [ "wheel" "docker" "tss" "dialout" ]; # tss: TPM access for Beyond Identity, dialout: serial ports (Web Serial)
     shell = pkgs.zsh;
     packages = with pkgs; [
       # firefox is installed via programs.firefox (see aboard.nix) so its
